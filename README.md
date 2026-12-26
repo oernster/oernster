@@ -16,7 +16,7 @@ Elite Dangerous, 3D printing and more).
 
 ---
 
-- 28+ years building software across defence, fintech, telecoms and startups
+- 29+ years building software across defence, fintech, telecoms and startups
 - 13+ years Python (backend, automation, distributed systems)
 - I design systems and organisations for:
   - clear decision ownership
@@ -26,6 +26,12 @@ Elite Dangerous, 3D printing and more).
 - Open to Staff/Principal engineering, integration/solutions architecture or modernisation-lead roles
 - Contributions to any of my repositories are under the terms in
   [CONTRIBUTING.md](https://github.com/oernster/.github/blob/main/CONTRIBUTING.md)
+
+---
+
+### ➣ Explore eInk reMarkable Paper Pro work: **[paperdev.ink](https://paperdev.ink)**
+
+A comprehensive set of applications developed specifically for the colour eInk device: the reMarkable Paper Pro.  
 
 ---
 
