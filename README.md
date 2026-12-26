@@ -29,7 +29,7 @@ Elite Dangerous, 3D printing and more).
 
 ---
 
-### ➣ Explore eInk reMarkable Paper Pro work: **[paperdev.ink](https://paperdev.ink)**
+### ➣ Explore colour eInk apps: **[paperdev.ink](https://paperdev.ink)**
 
 A comprehensive set of applications developed specifically for the colour eInk device: the reMarkable Paper Pro.  
 
