@@ -32,7 +32,7 @@ Elite Dangerous, 3D printing and more).
 ### ➣ Explore colour eInk apps: **[paperdev.ink](https://paperdev.ink)**
 
 A comprehensive set of applications developed specifically for the colour eInk device: the reMarkable Paper Pro.  
-Install one or more of these using [https://ernster.dev/InkFoundry](InkFoundry); available for Windows, macOS and linux.
+Install one or more of these using [InkFoundry](https://ernster.dev/InkFoundry); available for Windows, macOS and linux.
 
 ---
 
